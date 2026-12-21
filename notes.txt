@@ -1,2 +1,2 @@
-title=web
-keep=1
+local edit
+local web
